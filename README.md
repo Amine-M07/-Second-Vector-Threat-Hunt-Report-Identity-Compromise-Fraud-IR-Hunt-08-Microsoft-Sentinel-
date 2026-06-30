@@ -1,0 +1,1 @@
+# -Second-Vector-Threat-Hunt-Report-Identity-Compromise-Fraud-IR-Hunt-08-Microsoft-Sentinel-
